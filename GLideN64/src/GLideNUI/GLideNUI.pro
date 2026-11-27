@@ -42,6 +42,7 @@ TRANSLATIONS = gliden64_fr.ts \
                gliden64_es.ts \
                gliden64_pl.ts \
                gliden64_pt_BR.ts \
-               gliden64_ja.ts
+               gliden64_ja.ts \
+               gliden64_sv.ts
 
 DISTFILES +=
